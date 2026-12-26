@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "观照模式追问器 Pro",
+    "description": "按一下（/guanzhao 命令）观照一段文本或上一条 AI 回复。只做观照，不下真假结论。",
+    "detail": "docs/DETAIL.md"
+  }
+}
