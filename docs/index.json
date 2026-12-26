@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Guanzhao mode asker Pro",
+    "zh": "观照模式追问器 Pro"
+  },
+  "plugins": [
+    {
+      "name": "dsh-guanzhao-mode-ask-pro",
+      "title": {
+        "en": "Guanzhao mode asker Pro",
+        "zh": "观照模式追问器 Pro"
+      },
+      "description": {
+        "en": "One tap: /guanzhao command that reflects on a passage or the last AI reply. Asks; never judges.",
+        "zh": "按一下（/guanzhao 命令）观照一段文本或上一条 AI 回复，三问照出隐含立场、未言明前提与受益方。只做观照，不下真假结论。"
+      },
+      "icon": "icons/guanzhao-mode-ask-pro.svg",
+      "author": "ichuifeng",
+      "homepage": "https://github.com/ichuifeng/guanzhao-mode-ask-pro#readme",
+      "repository": {
+        "url": "https://github.com/ichuifeng/guanzhao-mode-ask-pro",
+        "directory": "dsh-plugin"
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798281267,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ichuifeng/guanzhao-mode-ask-pro",
+            "commit": "143d95008c31040722c7893f5c1c71a18c330224",
+            "path": "dsh-plugin"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ]
+    }
+  ]
+}
