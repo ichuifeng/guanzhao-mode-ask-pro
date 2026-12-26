@@ -31,13 +31,22 @@ agent 会用观照三问输出三张卡片：
 
 ## 怎么装
 
-### 方式一：本地目录（开发者）
+### 方式一：「发现」索引（推荐）
+
+DSH → 发现 → 添加索引源，贴入下面的 URL，然后搜索 `guanzhao`：
+
+- **公共索引**（社区精选，PR 合并后约 1 天生效）：
+  `https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json`
+- **私人索引**（立即可用）：
+  `https://raw.githubusercontent.com/ichuifeng/guanzhao-mode-ask-pro/main/docs/index.json`
+
+### 方式二：npm
+
+已发布到 npm：`dsh-guanzhao-mode-ask-pro`（latest 0.1.0）。
+
+### 方式三：本地目录（开发者）
 
 Plugins → Add plugin → 选本目录（`dsh-plugin/`）。
-
-### 方式二：Git 源（发布后）
-
-插件索引与发布流程见仓库根 `README.md` 与 `docs/`。
 
 ## 边界
 
