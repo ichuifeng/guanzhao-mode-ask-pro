@@ -38,13 +38,24 @@ node tools/sync.mjs
 
 ## 怎么装
 
-### 方式一：本地目录（开发者）
+装好后输入 `/guanzhao`（留空观照上一条 AI 回复）即用；web 界面还会多一个「观照」按钮。
+
+### 方式一：「发现」索引（推荐）
+
+在 DSH → 发现 → 添加索引源，贴入下面的 URL，然后搜索 `guanzhao`：
+
+- **公共索引**（社区精选，本插件 PR 合并后约 1 天生效）：
+  `https://cdn.jsdelivr.net/npm/dsh-plugin-catalog/index.json`
+- **私人索引**（本仓库，立即可用）：
+  `https://raw.githubusercontent.com/ichuifeng/guanzhao-mode-ask-pro/main/docs/index.json`
+
+### 方式二：npm
+
+已发布到 npm：`dsh-guanzhao-mode-ask-pro`（latest 0.1.0）。可在 DSH 插件页按包名搜索安装。
+
+### 方式三：本地目录（开发者）
 
 DSH → Plugins → Add plugin → 选本仓库 `dsh-plugin/` 目录。
-
-### 方式二：Git 源 / 「发现」索引（发布后）
-
-发布流程与索引地址见 `docs/`。装好后输入 `/guanzhao` 即用。
 
 ## 仓库内容
 
@@ -52,6 +63,7 @@ DSH → Plugins → Add plugin → 选本仓库 `dsh-plugin/` 目录。
 | --- | --- |
 | `dsh-plugin/` | DSH 插件包（bundle，含 `/guanzhao` 命令 + web 界面「观照」按钮） |
 | `tools/sync.mjs` | 从 guanzhao-mode-ask 同步 CORE，生成 `dsh-plugin/index.js` |
+| `tools/publish.mjs` | 本机无 npm CLI 时的 Node 直发发布脚本 |
 
 ## 边界与限制
 
