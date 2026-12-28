@@ -10,7 +10,7 @@
 
 但当你把思考外包给智能体，真正需要被照见的对象，往往就是**智能体自己输出的那段话**。Pro 把这个动作从「复制粘贴 + 说观照一下」三步，压缩成「按一下」：
 
-- 在 DSH web 界面点 composer 下方的**「观照」按钮** → 观照**上一条 AI 回复**；
+- 在 DSH web 界面点 composer 下方的**「观照」按钮** → 观照**输入框里的文本**（草稿为空则观照上一条 AI 回复）；
 - 或输入 `/guanzhao` → 自动观照**上一条 AI 回复**；
 - 或输入 `/guanzhao 文本` → 观照**你指定的文本**。
 
@@ -51,7 +51,7 @@ node tools/sync.mjs
 
 ### 方式二：npm
 
-已发布到 npm：`dsh-guanzhao-mode-ask-pro`（latest 0.1.0）。可在 DSH 插件页按包名搜索安装。
+已发布到 npm：`dsh-guanzhao-mode-ask-pro`（latest 0.1.2）。可在 DSH 插件页按包名搜索安装。
 
 ### 方式三：本地目录（开发者）
 
@@ -63,7 +63,6 @@ DSH → Plugins → Add plugin → 选本仓库 `dsh-plugin/` 目录。
 | --- | --- |
 | `dsh-plugin/` | DSH 插件包（bundle，含 `/guanzhao` 命令 + web 界面「观照」按钮） |
 | `tools/sync.mjs` | 从 guanzhao-mode-ask 同步 CORE，生成 `dsh-plugin/index.js` |
-| `tools/publish.mjs` | 本机无 npm CLI 时的 Node 直发发布脚本 |
 
 ## 边界与限制
 

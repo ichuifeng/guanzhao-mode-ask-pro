@@ -1,5 +1,5 @@
 // guanzhao-mode-ask-pro 浏览器端：在 composer 下方挂一个「观照」按钮。
-// 点击 = 自动执行 /guanzhao（观照上一条 AI 回复）。仅 web 界面可见；
+// 点击 = 观照输入框里的文本（草稿为空则观照上一条 AI 回复）。仅 web 界面可见；
 // iOS 原生界面不运行此文件，请使用 /guanzhao 命令。
 window.__ModuleLoader__.load({
   id: 'dsh-guanzhao-mode-ask-pro',
@@ -8,11 +8,14 @@ window.__ModuleLoader__.load({
     const h = React.createElement
 
     function GuanZhaoButton(props) {
-      const { inputActions } = props
+      const { inputActions, useInput } = props
       const [hover, setHover] = React.useState(false)
+      const draft = useInput((s) => s.draft) ?? ''
 
       const onClick = () => {
-        inputActions.setDraft('/guanzhao')
+        const text = (draft || '').trim()
+        // 草稿里有文本就观照草稿，否则观照上一条 AI 回复
+        inputActions.setDraft(text ? '/guanzhao ' + text : '/guanzhao')
         inputActions.submit()
       }
 
@@ -21,8 +24,8 @@ window.__ModuleLoader__.load({
         onClick,
         onMouseEnter: () => setHover(true),
         onMouseLeave: () => setHover(false),
-        title: '观照上一条 AI 回复：三问照出隐含立场、未言明前提与受益方（只追问，不裁决）',
-        'aria-label': '观照上一条 AI 回复',
+        title: '观照输入框里的文本：三问照出隐含立场、未言明前提与受益方（草稿为空则观照上一条 AI 回复）',
+        'aria-label': '观照输入框里的文本（草稿为空则观照上一条 AI 回复）',
         style: {
           display: 'inline-flex',
           alignItems: 'center',

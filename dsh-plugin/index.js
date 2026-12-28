@@ -5,6 +5,17 @@ const CORE = "对下面这段文本，只输出三张卡片，不下「真/假�
 
 const MAX_CHARS = 4000
 
+// 构造一条合规的 user 消息：DSH 的 UserMessage 要求 role:'user' 与唯一 id（缺 role 会让
+// dsh-llm-deepseek 的 serialize 在「首条消息无 role」时抛 TypeError，最终报 TRANSPORT）。
+function userMessage(text, kind) {
+  return {
+    role: 'user',
+    id: globalThis.crypto?.randomUUID?.() ?? (Date.now().toString(36) + Math.random().toString(36).slice(2)),
+    content: [{ type: 'text', text }],
+    source: { kind },
+  }
+}
+
 // 提取最后一条 assistant 消息的纯文本；无 assistant 消息返回 null，有但无文本返回空串
 function lastAssistantText(agent) {
   const messages = agent.session.deriveMessages()
@@ -59,10 +70,7 @@ export function apply(ctx) {
         target,
       ].join('\n')
 
-      agent.followup({
-        content: [{ type: 'text', text: prompt }],
-        source: { kind: 'guanzhao' },
-      })
+      agent.followup(userMessage(prompt, 'guanzhao'))
 
       return { kind: 'success', text: '已触发观照' }
     },

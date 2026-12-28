@@ -1,6 +1,6 @@
 {
   "name": "dsh-guanzhao-mode-ask-pro",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "观照模式追问器 Pro：按一下（/guanzhao 命令）观照一段文本或上一条 AI 回复。三问照出隐含立场、未言明前提与受益方。只做观照，不下真假结论。",
   "repository": {
     "type": "git",
@@ -46,7 +46,9 @@
     "client": {
       "platform": "web",
       "immediately": true,
-      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
     }
   }
 }

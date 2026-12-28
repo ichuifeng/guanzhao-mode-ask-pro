@@ -6,7 +6,7 @@
 
 安装后，DSH 增加两种触发方式：
 
-1. **「观照」按钮**：web 界面的 composer 下方多一个「观照」按钮，点一下 = 观照**上一条 AI 回复**。
+1. **「观照」按钮**：web 界面的 composer 下方多一个「观照」按钮，点一下 = 观照**输入框里的文本**（草稿为空则观照上一条 AI 回复）。
 2. **`/guanzhao` 命令**：
    - `/guanzhao` —— 观照**上一条 AI 回复**；
    - `/guanzhao 要观照的文本` —— 观照**你指定的文本**。
@@ -42,7 +42,7 @@ DSH → 发现 → 添加索引源，贴入下面的 URL，然后搜索 `guanzha
 
 ### 方式二：npm
 
-已发布到 npm：`dsh-guanzhao-mode-ask-pro`（latest 0.1.0）。
+已发布到 npm：`dsh-guanzhao-mode-ask-pro`（latest 0.1.2）。
 
 ### 方式三：本地目录（开发者）
 
