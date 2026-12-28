@@ -24,6 +24,19 @@
       },
       "versions": [
         {
+          "version": "0.1.2",
+          "publishTimestamp": 1798463424,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/ichuifeng/guanzhao-mode-ask-pro",
+            "commit": "fefe2ec05e7f2854750a39c3dc800c8c7339c7fd",
+            "path": "dsh-plugin"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        },
+        {
           "version": "0.1.0",
           "publishTimestamp": 1798281267,
           "source": {
