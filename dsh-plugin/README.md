@@ -21,6 +21,8 @@ agent 会用观照三问输出三张卡片：
 
 只做追问，不下真假结论，不给解决方案。
 
+> 三问观照（`/guanzhao` +「观照」按钮）由本插件（Pro）独占；「悟V9.0 深照 / 完整七层」由 Ultra（`guanzhao-mode-ask-ultra`）提供。两者可同时安装，互不冲突。
+
 ## 与「观照模式追问器」的区别
 
 | | guanzhao-mode-ask（原版） | guanzhao-mode-ask-pro（本插件） |
