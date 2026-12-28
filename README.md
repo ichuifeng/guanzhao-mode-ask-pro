@@ -26,6 +26,10 @@
 
 两者是**独立产品**：原版已发布、已收录，不因 Pro 而改动；Pro 是全新的 DSH 插件。
 
+## 与 Ultra 的分工
+
+三问观照由 **Pro 独占**（`/guanzhao` 命令 + web「观照」按钮）；「悟V9.0 深照 / 完整七层」由 **Ultra（[guanzhao-mode-ask-ultra](https://github.com/ichuifeng/guanzhao-mode-ask-ultra)）** 提供（`/shenzhao` +「深照」按钮）。两者分工明确、**可同时安装，互不冲突**。
+
 ## 三问内核的同步（方案 A）
 
 三问 CORE 的 source of truth 在 [`guanzhao-mode-ask/tools/sync.mjs`](https://github.com/ichuifeng/guanzhao-mode-ask/blob/main/tools/sync.mjs) 的 `CORE` 常量里。本仓库 `tools/sync.mjs` 从那里提取 CORE，生成 `dsh-plugin/index.js`：
