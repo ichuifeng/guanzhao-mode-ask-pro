@@ -1,3 +1,5 @@
+> ⚠️ **本仓库已退役（deprecated）。** Pro 的「按一下观照」能力已并入 [guanzhao-mode-ask](https://github.com/ichuifeng/guanzhao-mode-ask) v2.0.0（`/guanzhao` 命令 +「观照」按钮都在那里）。请改装原版；本仓库保留存档，不再更新。
+
 # 观照模式追问器 Pro · GuanZhao Mode Asker Pro
 
 **按一下，观照一段文本或上一条 AI 回复。**
